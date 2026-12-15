@@ -1,0 +1,12 @@
+# credentials
+config/secret.json
+
+# generated outputs (summaries, trajectories, caches, logs)
+results/*
+!results/mm_*_vectors.pt
+serper_cache/
+logs/
+data/hotpot_corpus.json
+
+__pycache__/
+*.pyc

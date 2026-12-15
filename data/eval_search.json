@@ -1,0 +1,1002 @@
+[
+ {
+  "question": "What sport does Jo\u00e3o Schlittler play?",
+  "possible_answers": "[\"judo\"]",
+  "s_pop": 71
+ },
+ {
+  "question": "In what city was Marie-H\u00e9l\u00e8ne Aubert born?",
+  "possible_answers": "[\"Nantes\"]",
+  "s_pop": 74
+ },
+ {
+  "question": "What sport does Miroslav Milutinovi\u0107 play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 28
+ },
+ {
+  "question": "What sport does Ram\u00f3n Rodr\u00edguez play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 58
+ },
+ {
+  "question": "Who is the author of Skyscraper?",
+  "possible_answers": "[\"David Auburn\"]",
+  "s_pop": 82
+ },
+ {
+  "question": "In what city was Bob Warlick born?",
+  "possible_answers": "[\"Hickory\", \"Hickory, North Carolina\"]",
+  "s_pop": 80
+ },
+ {
+  "question": "In what city was James Brown born?",
+  "possible_answers": "[\"Leith\"]",
+  "s_pop": 73
+ },
+ {
+  "question": "What is Debra Weeks's occupation?",
+  "possible_answers": "[\"journalist\", \"journo\", \"journalists\", \"television producer\", \"TV producer\", \"producer\", \"Tv producer\", \"Series Producer\", \"Producer (television)\", \"Television executive producer\"]",
+  "s_pop": 63
+ },
+ {
+  "question": "What sport does Agust\u00edn Elduayen play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "In what city was Jurgis Karnavi\u010dius born?",
+  "possible_answers": "[\"Vilnius\", \"Vilna\", \"Wilno\", \"Vilne\", \"Wilna\", \"Vi\u013c\u0146a\", \"Vilnia\", \"Vilno\", \"Vilnyus\"]",
+  "s_pop": 69
+ },
+ {
+  "question": "What sport does Maxwell Griffin play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 89
+ },
+ {
+  "question": "What sport does Ali Sami Yachir play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 54
+ },
+ {
+  "question": "What genre is It Sounds Like?",
+  "possible_answers": "[\"progressive house\", \"Progressive House\", \"Prog House\"]",
+  "s_pop": 82
+ },
+ {
+  "question": "What sport does Sa\u0161a Jani\u0107 play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 45
+ },
+ {
+  "question": "Who is the author of Dancing on Coral?",
+  "possible_answers": "[\"Glenda Adams\", \"Glenda Emilie Adams\"]",
+  "s_pop": 60
+ },
+ {
+  "question": "What sport does Pablo Aguilar play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 45
+ },
+ {
+  "question": "What sport does Oyanaisis Gelis play?",
+  "possible_answers": "[\"basketball\", \"hoops\", \"b-ball\", \"basket ball\", \"BB\", \"Basketball\"]",
+  "s_pop": 39
+ },
+ {
+  "question": "Who is the author of Beyond?",
+  "possible_answers": "[\"Chris Impey\", \"Christopher David Impey\"]",
+  "s_pop": 93
+ },
+ {
+  "question": "What is Henry Feilden's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 58
+ },
+ {
+  "question": "What is Elvin Penner's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "Who is the author of Men and Women?",
+  "possible_answers": "[\"David Belasco\"]",
+  "s_pop": 91
+ },
+ {
+  "question": "What sport does Elias MacDonald play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 46
+ },
+ {
+  "question": "In what city was Harold Reetz born?",
+  "possible_answers": "[\"Watseka\", \"Watseka, Illinois\"]",
+  "s_pop": 64
+ },
+ {
+  "question": "In what country is Tangal-e Behdan?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 40
+ },
+ {
+  "question": "What is John D. Maurice's occupation?",
+  "possible_answers": "[\"journalist\", \"journo\", \"journalists\"]",
+  "s_pop": 36
+ },
+ {
+  "question": "In what city was Beniamino Di Giacomo born?",
+  "possible_answers": "[\"Porto Recanati\"]",
+  "s_pop": 100
+ },
+ {
+  "question": "What genre is Eddie & the Gang with No Name?",
+  "possible_answers": "[\"young adult literature\", \"juvenile fiction\", \"YA\", \"youth literature\", \"juvenile literature\", \"young adult fiction\", \"YA literature\", \"YA fiction\"]",
+  "s_pop": 66
+ },
+ {
+  "question": "In what country is Donji Matejevac?",
+  "possible_answers": "[\"Serbia\", \"\ud83c\uddf7\ud83c\uddf8\", \"Republic of Serbia\", \"Republika Srbija\", \"rs\", \"Srbija\", \"SRB\", \"RS\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "In what country is Los Santos mine?",
+  "possible_answers": "[\"Spain\", \"Espa\u00f1a\", \"Kingdom of Spain\", \"ES\", \"ESP\"]",
+  "s_pop": 87
+ },
+ {
+  "question": "In what country is Javar Tan?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 40
+ },
+ {
+  "question": "What sport does Roberto Nani play?",
+  "possible_answers": "[\"alpine skiing\"]",
+  "s_pop": 68
+ },
+ {
+  "question": "Who was the producer of Today?",
+  "possible_answers": "[\"Carlos Santana\", \"Carlos Augusto Alves Santana\"]",
+  "s_pop": 75
+ },
+ {
+  "question": "Who was the director of September?",
+  "possible_answers": "[\"Tian Zhuangzhuang\", \"Zhuangzhuang Tian\", \"T\u2018ien Chuang-chuang\", \"T\u2018ien, Chuang-chuang\", \"Chuang-chuang T\u2018ien\"]",
+  "s_pop": 64
+ },
+ {
+  "question": "In what city was Nina Dittrich born?",
+  "possible_answers": "[\"Vienna\", \"Wien\", \"Vienna, Austria\", \"W\"]",
+  "s_pop": 93
+ },
+ {
+  "question": "What genre is Deivos?",
+  "possible_answers": "[\"death metal\", \"Death Metal\"]",
+  "s_pop": 96
+ },
+ {
+  "question": "In what country is Tad?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 53
+ },
+ {
+  "question": "What sport does Israel Andrade play?",
+  "possible_answers": "[\"basketball\", \"hoops\", \"b-ball\", \"basket ball\", \"BB\", \"Basketball\"]",
+  "s_pop": 86
+ },
+ {
+  "question": "Who is the author of Black?",
+  "possible_answers": "[\"Joyce Carol Oates\"]",
+  "s_pop": 75
+ },
+ {
+  "question": "Who is the author of Baby?",
+  "possible_answers": "[\"Kirsten Thorup\"]",
+  "s_pop": 83
+ },
+ {
+  "question": "Who is the author of Something More?",
+  "possible_answers": "[\"Paul Cornell\", \"Paul Douglas Cornell\"]",
+  "s_pop": 58
+ },
+ {
+  "question": "What sport does All-Ireland Senior Club Camogie Championship 1970 play?",
+  "possible_answers": "[\"camogie\"]",
+  "s_pop": 33
+ },
+ {
+  "question": "Who was the producer of Revelations?",
+  "possible_answers": "[\"Tony Gayton\"]",
+  "s_pop": 86
+ },
+ {
+  "question": "In what country is T\u00eabo?",
+  "possible_answers": "[\"People's Republic of China\", \"China\", \"CN\", \"PR China\", \"PRC\", \"cn\", \"CHN\", \"\ud83c\udde8\ud83c\uddf3\", \"China PR\", \"Mainland China\"]",
+  "s_pop": 15
+ },
+ {
+  "question": "Who was the composer of To The West?",
+  "possible_answers": "[\"Henry Russell\"]",
+  "s_pop": 39
+ },
+ {
+  "question": "What sport does Lek Kcira play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 72
+ },
+ {
+  "question": "What is Dmitriyev the capital of?",
+  "possible_answers": "[\"Dmitriyevsky District\"]",
+  "s_pop": 98
+ },
+ {
+  "question": "Who was the director of These Children?",
+  "possible_answers": "[\"Mario Mattoli\"]",
+  "s_pop": 94
+ },
+ {
+  "question": "What is the religion of Ecclesiastical Statistics?",
+  "possible_answers": "[\"Catholic Church\", \"Roman Catholic Church\", \"Church\", \"Roman Apostolic Catholic Church\"]",
+  "s_pop": 3
+ },
+ {
+  "question": "What genre is Background?",
+  "possible_answers": "[\"documentary film\", \"documentary movie\", \"doc\", \"film documentary\", \"motion picture documentary\", \"documentary\", \"factual film\"]",
+  "s_pop": 93
+ },
+ {
+  "question": "In what city was Ricardo S\u00e1nchez born?",
+  "possible_answers": "[\"Guadalajara\", \"Guadalajara, Jalisco\", \"Guadalajara, Jalisco, Mexico\", \"Guadalajara, Mexico\", \"Guadalajara, M\u00e9xico\"]",
+  "s_pop": 81
+ },
+ {
+  "question": "In what country is Eeuwfeestkliniek?",
+  "possible_answers": "[\"Belgium\", \"Kingdom of Belgium\", \"BEL\", \"be\", \"\ud83c\udde7\ud83c\uddea\", \"BE\"]",
+  "s_pop": 66
+ },
+ {
+  "question": "What genre is Neighbours?",
+  "possible_answers": "[\"synth-pop\", \"synthesizer pop\", \"techno-pop\", \"synthpop\"]",
+  "s_pop": 57
+ },
+ {
+  "question": "Who is the author of Martin?",
+  "possible_answers": "[\"Alasdair Gray\", \"Alasdair James Gray\"]",
+  "s_pop": 65
+ },
+ {
+  "question": "What sport does Radoslav \u0160koln\u00edk play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 33
+ },
+ {
+  "question": "In what city was Bob Cremins born?",
+  "possible_answers": "[\"Pelham Manor\", \"Pelham Manor, New York\"]",
+  "s_pop": 51
+ },
+ {
+  "question": "In what city was Juha Jokela born?",
+  "possible_answers": "[\"Tampere\", \"Tammerfors\"]",
+  "s_pop": 88
+ },
+ {
+  "question": "In what city was Matt Moralee born?",
+  "possible_answers": "[\"Newcastle upon Tyne\", \"Newcastle\", \"Newcastle-on-Tyne\", \"Newcastle upon Tyne (parish)\", \"Newcastle-upon-Tyne\"]",
+  "s_pop": 55
+ },
+ {
+  "question": "What is Boutheina Jabnoun's occupation?",
+  "possible_answers": "[\"journalist\", \"journo\", \"journalists\"]",
+  "s_pop": 57
+ },
+ {
+  "question": "What genre is Astro?",
+  "possible_answers": "[\"reggae\", \"reggae music\"]",
+  "s_pop": 46
+ },
+ {
+  "question": "Who is the author of Let's Not?",
+  "possible_answers": "[\"Isaac Asimov\", \"Isaak Osimov\", \"Paul French\", \"Asimov\", \"Isaak Ozimov\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "Who was the director of Driven?",
+  "possible_answers": "[\"Maurice Elvey\"]",
+  "s_pop": 76
+ },
+ {
+  "question": "Who is the author of Pursuit?",
+  "possible_answers": "[\"Andy Mangels\"]",
+  "s_pop": 38
+ },
+ {
+  "question": "In what country is Kozi\u0107i?",
+  "possible_answers": "[\"Bosnia and Herzegovina\", \"Bosnia-Herzegovina\", \"Bosnia\", \"BiH\", \"Bosnia & Herzegovina\", \"B&H\", \"\ud83c\udde7\ud83c\udde6\", \"ba\", \"BIH\"]",
+  "s_pop": 37
+ },
+ {
+  "question": "Who is the author of New York?",
+  "possible_answers": "[\"Anthony Burgess\", \"John Anthony Burgess Wilson\", \"John Burgess Wilson\", \"Joseph Kell\"]",
+  "s_pop": 64
+ },
+ {
+  "question": "Who was the screenwriter for Goodbye?",
+  "possible_answers": "[\"Heddy Honigmann\"]",
+  "s_pop": 82
+ },
+ {
+  "question": "In what country is Brizambourg?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 80
+ },
+ {
+  "question": "Who is the author of Malvaloca?",
+  "possible_answers": "[\"Quintero brothers\", \"Hermanos \u00c1lvarez Quintero\", \"Hermanos Alvarez Quintero\"]",
+  "s_pop": 41
+ },
+ {
+  "question": "Who is the author of Fire?",
+  "possible_answers": "[\"Alan Rodgers\"]",
+  "s_pop": 62
+ },
+ {
+  "question": "Who was the composer of Prelude for Clarinet?",
+  "possible_answers": "[\"Krzysztof Penderecki\", \"Krzysztof Eugeniusz Penderecki\"]",
+  "s_pop": 86
+ },
+ {
+  "question": "What sport does Matteo Pivotto play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 61
+ },
+ {
+  "question": "In what country is Barice, Donji Vakuf?",
+  "possible_answers": "[\"Bosnia and Herzegovina\", \"Bosnia-Herzegovina\", \"Bosnia\", \"BiH\", \"Bosnia & Herzegovina\", \"B&H\", \"\ud83c\udde7\ud83c\udde6\", \"ba\", \"BIH\"]",
+  "s_pop": 44
+ },
+ {
+  "question": "In what country is Toronto Northwest?",
+  "possible_answers": "[\"Canada\", \"Dominion of Canada\", \"British North America\", \"CAN\", \"CA\", \"ca\", \"can\", \"Can.\"]",
+  "s_pop": 86
+ },
+ {
+  "question": "In what country is Graitschen bei B\u00fcrgel?",
+  "possible_answers": "[\"Germany\", \"FRG\", \"BRD\", \"Bundesrepublik Deutschland\", \"Federal Republic of Germany\", \"de\", \"Deutschland\", \"GER\", \"BR Deutschland\", \"DE\"]",
+  "s_pop": 66
+ },
+ {
+  "question": "What sport does Guyana women's national field hockey team play?",
+  "possible_answers": "[\"field hockey\", \"hockey\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "In what country is Borys\u0142awice?",
+  "possible_answers": "[\"Poland\", \"POL\", \"Republic of Poland\", \"PL\", \"Polska\"]",
+  "s_pop": 53
+ },
+ {
+  "question": "What genre is Theatre?",
+  "possible_answers": "[\"mathcore\", \"math metal\", \"noisecore\"]",
+  "s_pop": 92
+ },
+ {
+  "question": "In what country is Gmina Lubsza?",
+  "possible_answers": "[\"Poland\", \"POL\", \"Republic of Poland\", \"PL\", \"Polska\"]",
+  "s_pop": 86
+ },
+ {
+  "question": "What genre is Brain Slaves?",
+  "possible_answers": "[\"neo-psychedelia\"]",
+  "s_pop": 90
+ },
+ {
+  "question": "In what country is Cos?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 61
+ },
+ {
+  "question": "What genre is Flare?",
+  "possible_answers": "[\"J-pop\", \"Japanese pop\", \"jpop\"]",
+  "s_pop": 76
+ },
+ {
+  "question": "What is Sir Thomas Clarges, 3rd Baronet's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 39
+ },
+ {
+  "question": "In what city was Abraham Raimbach born?",
+  "possible_answers": "[\"London\", \"London, UK\", \"London, United Kingdom\", \"London, England\", \"Modern Babylon\"]",
+  "s_pop": 91
+ },
+ {
+  "question": "Who was the screenwriter for Party?",
+  "possible_answers": "[\"Jay Woelfel\"]",
+  "s_pop": 64
+ },
+ {
+  "question": "What is Shorty Hamilton's occupation?",
+  "possible_answers": "[\"actor\", \"actress\", \"actors\", \"actresses\"]",
+  "s_pop": 89
+ },
+ {
+  "question": "In what city was Pierre-Yves Barr\u00e9 born?",
+  "possible_answers": "[\"Paris\", \"City of Light\", \"Paris, France\"]",
+  "s_pop": 57
+ },
+ {
+  "question": "Who was the screenwriter for Death of a Batman?",
+  "possible_answers": "[\"Roger Marshall\"]",
+  "s_pop": 61
+ },
+ {
+  "question": "In what country is Movra\u017e?",
+  "possible_answers": "[\"Slovenia\", \"Slovenija\", \"Republika Slovenija\", \"si\", \"\ud83c\uddf8\ud83c\uddee\", \"svn\", \"slo\", \"Republic of Slovenia\", \"SLO\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "Who is the author of J\u00e4\u00e4peili?",
+  "possible_answers": "[\"Aaro Hellaakoski\", \"Aaro Antti Hellaakoski\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "What sport does Alexei Ugarov play?",
+  "possible_answers": "[\"ice hockey\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "What sport does canoeing at the 2014 Asian Games \u2013 women's K-4 500 metres play?",
+  "possible_answers": "[\"canoeing and kayaking\"]",
+  "s_pop": 26
+ },
+ {
+  "question": "In what country is Villalcampo?",
+  "possible_answers": "[\"Spain\", \"Espa\u00f1a\", \"Kingdom of Spain\", \"ES\", \"ESP\"]",
+  "s_pop": 93
+ },
+ {
+  "question": "Who is the author of Talent?",
+  "possible_answers": "[\"Christopher Golden\"]",
+  "s_pop": 97
+ },
+ {
+  "question": "What sport does Abdoul Thiam play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 58
+ },
+ {
+  "question": "What sport does Bob Priddy play?",
+  "possible_answers": "[\"basketball\", \"hoops\", \"b-ball\", \"basket ball\", \"BB\", \"Basketball\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "What is Paul Caillaud's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 35
+ },
+ {
+  "question": "What sport does Timon Dobias play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 38
+ },
+ {
+  "question": "In what country is Landresse?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 99
+ },
+ {
+  "question": "What sport does Yuri Koroviansky play?",
+  "possible_answers": "[\"volleyball\"]",
+  "s_pop": 44
+ },
+ {
+  "question": "What is Domingo Eyzaguirre's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 47
+ },
+ {
+  "question": "What is the religion of Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez?",
+  "possible_answers": "[\"Catholic Church\", \"Roman Catholic Church\", \"Church\", \"Roman Apostolic Catholic Church\"]",
+  "s_pop": 28
+ },
+ {
+  "question": "Who is the author of The World Before?",
+  "possible_answers": "[\"Karen Traviss\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "What is Wallace Dollase's occupation?",
+  "possible_answers": "[\"horse trainer\", \"racehorse trainer\"]",
+  "s_pop": 100
+ },
+ {
+  "question": "What genre is Betrayal?",
+  "possible_answers": "[\"crime film\", \"crime movie\"]",
+  "s_pop": 72
+ },
+ {
+  "question": "In what city was John A. Shaud born?",
+  "possible_answers": "[\"Cleveland\", \"Cleveland, Ohio\", \"Cleveland, OH\"]",
+  "s_pop": 84
+ },
+ {
+  "question": "In what city was Juan Manuel Montero V\u00e1zquez born?",
+  "possible_answers": "[\"Palencia\"]",
+  "s_pop": 60
+ },
+ {
+  "question": "Who is the author of The Great Perhaps?",
+  "possible_answers": "[\"Joe Meno\"]",
+  "s_pop": 83
+ },
+ {
+  "question": "What sport does Gerg\u0151 Kov\u00e1cs play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 56
+ },
+ {
+  "question": "In what country is Asalem Rural District?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 54
+ },
+ {
+  "question": "Who was the producer of The Hayseeds' Back-blocks Show?",
+  "possible_answers": "[\"Beaumont Smith\", \"Frank Beaumont Smith\", \"Beau Smith\"]",
+  "s_pop": 99
+ },
+ {
+  "question": "In what country is Quebec Route 213?",
+  "possible_answers": "[\"Canada\", \"Dominion of Canada\", \"British North America\", \"CAN\", \"CA\", \"ca\", \"can\", \"Can.\"]",
+  "s_pop": 90
+ },
+ {
+  "question": "What is Paolo Pellizzari's occupation?",
+  "possible_answers": "[\"photographer\", \"photog\", \"photographers\"]",
+  "s_pop": 74
+ },
+ {
+  "question": "In what country is Devanur?",
+  "possible_answers": "[\"India\", \"Bharat\", \"Hindustan\", \"Bharatvarsh\", \"in\", \"IN\", \"Republic of India\", \"\ud83c\uddee\ud83c\uddf3\", \"IND\", \"Aryavratt\"]",
+  "s_pop": 89
+ },
+ {
+  "question": "In what city was Montxu Miranda born?",
+  "possible_answers": "[\"Santurtzi\", \"Santurce\"]",
+  "s_pop": 60
+ },
+ {
+  "question": "What is the religion of Bernard Yago?",
+  "possible_answers": "[\"Catholic Church\", \"Roman Catholic Church\", \"Church\", \"Roman Apostolic Catholic Church\"]",
+  "s_pop": 76
+ },
+ {
+  "question": "What sport does Best play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 80
+ },
+ {
+  "question": "In what city was Grant Bramwell born?",
+  "possible_answers": "[\"Gisborne\", \"Gisborne, New Zealand\"]",
+  "s_pop": 98
+ },
+ {
+  "question": "Who is the father of Blue Peter?",
+  "possible_answers": "[\"War Admiral\"]",
+  "s_pop": 96
+ },
+ {
+  "question": "What is John Barnes's occupation?",
+  "possible_answers": "[\"monk\", \"monks\"]",
+  "s_pop": 69
+ },
+ {
+  "question": "In what country is Asseek River?",
+  "possible_answers": "[\"Canada\", \"Dominion of Canada\", \"British North America\", \"CAN\", \"CA\", \"ca\", \"can\", \"Can.\"]",
+  "s_pop": 37
+ },
+ {
+  "question": "What sport does Ye Zhibin play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 65
+ },
+ {
+  "question": "Who is the author of Template?",
+  "possible_answers": "[\"Matt Hughes\", \"Matthew Hughes\"]",
+  "s_pop": 42
+ },
+ {
+  "question": "In what city was Li Huai Min born?",
+  "possible_answers": "[\"Hong Kong\", \"HKSAR\", \"HKG\", \"HK\", \"Hong Kong SAR\", \"China Hong Kong\", \"Hong Kong, China\", \"hk\", \"Hong Kong SAR, China\", \"\ud83c\udded\ud83c\uddf0\", \"Hong Kong Special Administrative Region\", \"Hongkong\", \"xiang gang\"]",
+  "s_pop": 80
+ },
+ {
+  "question": "What genre is Drive On?",
+  "possible_answers": "[\"pop music\", \"pop\", \"Pop\"]",
+  "s_pop": 90
+ },
+ {
+  "question": "What is John Blake, Jr.'s occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 95
+ },
+ {
+  "question": "What sport does Archie Needham play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 66
+ },
+ {
+  "question": "What is Modou Dia's occupation?",
+  "possible_answers": "[\"diplomat\", \"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 51
+ },
+ {
+  "question": "What genre is McKendree Long?",
+  "possible_answers": "[\"portrait\", \"portraiture\", \"portrait art\"]",
+  "s_pop": 57
+ },
+ {
+  "question": "In what country is Sholoktu?",
+  "possible_answers": "[\"Afghanistan\", \"af\", \"\ud83c\udde6\ud83c\uddeb\", \"AFG\"]",
+  "s_pop": 18
+ },
+ {
+  "question": "Who is the author of Time Enough?",
+  "possible_answers": "[\"Damon Knight\", \"Damon Francis Knight\", \"Stuart Fleming\", \"Conanight\"]",
+  "s_pop": 59
+ },
+ {
+  "question": "What is Clement Baker's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 43
+ },
+ {
+  "question": "Who is the author of Love All?",
+  "possible_answers": "[\"Molly Parkin\"]",
+  "s_pop": 54
+ },
+ {
+  "question": "Who was the composer of Cue Ball Cat?",
+  "possible_answers": "[\"Scott Bradley\", \"Walter Scott Bradley\"]",
+  "s_pop": 70
+ },
+ {
+  "question": "What sport does Patrick Edema play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 49
+ },
+ {
+  "question": "What sport does Scott Muirhead play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 74
+ },
+ {
+  "question": "What sport does Koumiba Djossouvi play?",
+  "possible_answers": "[\"rugby union\", \"rugby\"]",
+  "s_pop": 46
+ },
+ {
+  "question": "What sport does Harry Clay play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 54
+ },
+ {
+  "question": "In what city was Izumi Iimura born?",
+  "possible_answers": "[\"Japan\", \"State of Japan\", \"Land of the Rising Sun\", \"Nihon\", \"Nippon\", \"JP\", \"Nippon-koku\", \"Nihon-koku\", \"JA\", \"JPN\", \"jp\", \"JAP\", \"Ja\", \"Jap\"]",
+  "s_pop": 30
+ },
+ {
+  "question": "What sport does 2009 Atlantic Coast Conference Baseball Tournament play?",
+  "possible_answers": "[\"baseball\", \"America's pastime\", \"\u26be\"]",
+  "s_pop": 88
+ },
+ {
+  "question": "Who was the producer of The Lie?",
+  "possible_answers": "[\"Independent Moving Pictures\", \"Independent Moving Pictures Company\"]",
+  "s_pop": 95
+ },
+ {
+  "question": "What genre is Reach?",
+  "possible_answers": "[\"country music\", \"country and western\", \"country & western\", \"country\", \"Nashville sound\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "What is J. Da Silva's occupation?",
+  "possible_answers": "[\"cricket umpire\", \"umpire\"]",
+  "s_pop": 92
+ },
+ {
+  "question": "Who was the screenwriter for Tine?",
+  "possible_answers": "[\"Knud Leif Thomsen\"]",
+  "s_pop": 99
+ },
+ {
+  "question": "In what country is Aminabad?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 24
+ },
+ {
+  "question": "In what country is Al-Fajr Arabsalim?",
+  "possible_answers": "[\"Lebanon\", \"\ud83c\uddf1\ud83c\udde7\", \"LBN\", \"Lebanese Republic\", \"lb\", \"Republic of Lebanon\"]",
+  "s_pop": 44
+ },
+ {
+  "question": "Who was the director of The Wolf?",
+  "possible_answers": "[\"Michael Curtiz\"]",
+  "s_pop": 95
+ },
+ {
+  "question": "Who is the author of Het uur tussen hond en wolf?",
+  "possible_answers": "[\"Maarten 't Hart\", \"Martin Hart\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "Who was the composer of Symphony No. 8?",
+  "possible_answers": "[\"Einojuhani Rautavaara\", \"Eino Juhani Rautavaara\", \"Eino-Juhani Rautavaara\"]",
+  "s_pop": 92
+ },
+ {
+  "question": "What is John Williams Tobey's occupation?",
+  "possible_answers": "[\"architect\"]",
+  "s_pop": 89
+ },
+ {
+  "question": "Who is the author of The Guard?",
+  "possible_answers": "[\"Ezzat el Kamhawi\"]",
+  "s_pop": 43
+ },
+ {
+  "question": "In what country is La Roche-Clermault?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 70
+ },
+ {
+  "question": "What is Derek Wheatley's occupation?",
+  "possible_answers": "[\"novelist\", \"barrister\", \"barrister-at-law\", \"Bar-at-law\"]",
+  "s_pop": 43
+ },
+ {
+  "question": "In what country is Karahasanl\u0131?",
+  "possible_answers": "[\"Turkey\", \"Republic of Turkey\", \"\ud83c\uddf9\ud83c\uddf7\", \"TUR\", \"TR\"]",
+  "s_pop": 27
+ },
+ {
+  "question": "Who was the screenwriter for Boquitas pintadas?",
+  "possible_answers": "[\"Manuel Puig\", \"Juan Manuel Puig Delledonne\"]",
+  "s_pop": 92
+ },
+ {
+  "question": "In what country is Eslamabad-e Mashayekh?",
+  "possible_answers": "[\"Iran\", \"Islamic Republic of Iran\", \"Persia\", \"ir\", \"Islamic Rep. Iran\", \"\ud83c\uddee\ud83c\uddf7\"]",
+  "s_pop": 22
+ },
+ {
+  "question": "Who is the author of World of Wonder?",
+  "possible_answers": "[\"Fletcher Pratt\", \"Irvin Lester\", \"George U. Fletcher\", \"Murray Fletcher Pratt\"]",
+  "s_pop": 51
+ },
+ {
+  "question": "Who was the composer of The Giants?",
+  "possible_answers": "[\"Joseph Koo\", \"Koo Ka Fai\", \"Joseph Koo Kar-Fai\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "Who is the father of Donor?",
+  "possible_answers": "[\"Challedon\"]",
+  "s_pop": 44
+ },
+ {
+  "question": "What genre is Mother?",
+  "possible_answers": "[\"rock music\", \"rock and roll\", \"rock\", \"Rock\"]",
+  "s_pop": 79
+ },
+ {
+  "question": "Who is the author of The Every Boy?",
+  "possible_answers": "[\"Dana Adam Shapiro\"]",
+  "s_pop": 53
+ },
+ {
+  "question": "In what city was Steve McDonald born?",
+  "possible_answers": "[\"Birmingham\", \"Birmingham, England\", \"Birmingham, West Midlands\"]",
+  "s_pop": 33
+ },
+ {
+  "question": "Who is the author of The Hero?",
+  "possible_answers": "[\"Rabindranath Tagore\", \"Rab\u012bndran\u0101tha Th\u0101kur\", \"Kabiguru\", \"Tagore\", \"Bishwakabi\", \"R. Tagore\", \"Rabindranat Tagor\", \"Bhanu Singha Thakur\", \"Gurudev\", \"Biswakabi\", \"Nyi Wang G\u00f6npo\", \"Tagore, rabindranath\"]",
+  "s_pop": 22
+ },
+ {
+  "question": "What is the capital of arrondissement of Florac?",
+  "possible_answers": "[\"Florac\"]",
+  "s_pop": 85
+ },
+ {
+  "question": "What sport does Bobby Windsor play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 74
+ },
+ {
+  "question": "What is the capital of Yunguyo Province?",
+  "possible_answers": "[\"Yunguyo\"]",
+  "s_pop": 93
+ },
+ {
+  "question": "In what country is Neal?",
+  "possible_answers": "[\"United States of America\", \"the United States of America\", \"America\", \"U.S.A.\", \"USA\", \"U.S.\", \"US\", \"the US\", \"the USA\", \"US of A\", \"the United States\", \"U. S. A.\", \"U. S.\", \"the States\", \"the U.S.\", \"'Merica\", \"U.S\", \"United States\", \"'Murica\"]",
+  "s_pop": 40
+ },
+ {
+  "question": "What is Lorena Corona Vald\u00e9s's occupation?",
+  "possible_answers": "[\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]",
+  "s_pop": 35
+ },
+ {
+  "question": "What is Alan Mauritz Swanson's occupation?",
+  "possible_answers": "[\"composer\"]",
+  "s_pop": 55
+ },
+ {
+  "question": "In what country is 112th United States Colored Infantry?",
+  "possible_answers": "[\"United States of America\", \"the United States of America\", \"America\", \"U.S.A.\", \"USA\", \"U.S.\", \"US\", \"the US\", \"the USA\", \"US of A\", \"the United States\", \"U. S. A.\", \"U. S.\", \"the States\", \"the U.S.\", \"'Merica\", \"U.S\", \"United States\", \"'Murica\"]",
+  "s_pop": 35
+ },
+ {
+  "question": "What sport does Masahito Noto play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 96
+ },
+ {
+  "question": "What sport does 1998\u201399 Slovenian Basketball League play?",
+  "possible_answers": "[\"basketball\", \"hoops\", \"b-ball\", \"basket ball\", \"BB\", \"Basketball\"]",
+  "s_pop": 62
+ },
+ {
+  "question": "Who is the father of George?",
+  "possible_answers": "[\"David VII of Georgia\"]",
+  "s_pop": 68
+ },
+ {
+  "question": "Who was the screenwriter for Daybreak?",
+  "possible_answers": "[\"Albert Capellani\"]",
+  "s_pop": 75
+ },
+ {
+  "question": "What genre is Ruth Berman Harris?",
+  "possible_answers": "[\"jazz\", \"jazz music\", \"jass\", \"jas\", \"jaz\", \"Jazz\"]",
+  "s_pop": 50
+ },
+ {
+  "question": "In what city was Robin Williams born?",
+  "possible_answers": "[\"Christchurch\", \"Christchurch, New Zealand\"]",
+  "s_pop": 82
+ },
+ {
+  "question": "What genre is Mars?",
+  "possible_answers": "[\"science fiction film\", \"sci-fi film\", \"science fiction movie\", \"sci-fi movie\", \"scifi film\", \"scifi movie\", \"sci fi film\", \"sci fi movie\", \"scifi-film\", \"scifi\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "What sport does 1989\u201390 1. Slovensk\u00e1 n\u00e1rodn\u00e1 hokejov\u00e1 liga season play?",
+  "possible_answers": "[\"ice hockey\"]",
+  "s_pop": 28
+ },
+ {
+  "question": "In what country is Francheville Aerodrome?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 52
+ },
+ {
+  "question": "In what city was Din Joe Crowley born?",
+  "possible_answers": "[\"Rathmore, County Kerry\"]",
+  "s_pop": 69
+ },
+ {
+  "question": "In what country is Bud?",
+  "possible_answers": "[\"United States of America\", \"the United States of America\", \"America\", \"U.S.A.\", \"USA\", \"U.S.\", \"US\", \"the US\", \"the USA\", \"US of A\", \"the United States\", \"U. S. A.\", \"U. S.\", \"the States\", \"the U.S.\", \"'Merica\", \"U.S\", \"United States\", \"'Murica\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "What genre is I Will Be There?",
+  "possible_answers": "[\"country music\", \"country and western\", \"country & western\", \"country\", \"Nashville sound\"]",
+  "s_pop": 88
+ },
+ {
+  "question": "What is the religion of Gabriel Sharma?",
+  "possible_answers": "[\"Anglicanism\", \"Anglicanism, Anglican Church\"]",
+  "s_pop": 49
+ },
+ {
+  "question": "Who is the author of One More Time?",
+  "possible_answers": "[\"Carol Burnett\", \"Carol Creighton Burnett\"]",
+  "s_pop": 98
+ },
+ {
+  "question": "Who was the composer of Pocket?",
+  "possible_answers": "[\"Ai Otsuka\", \"Ai Otuka\", \"AIO\", \"aio\"]",
+  "s_pop": 32
+ },
+ {
+  "question": "What genre is Conversations?",
+  "possible_answers": "[\"contemporary Christian music\", \"inspirational music\", \"CCM\", \"Contemporary Christian music\"]",
+  "s_pop": 99
+ },
+ {
+  "question": "In what country is Jauldes?",
+  "possible_answers": "[\"France\", \"fr\", \"FR\", \"R\u00e9publique fran\u00e7aise\", \"La France\", \"Republic of France\", \"French Republic\", \"FRA\", \"the Hexagon\"]",
+  "s_pop": 48
+ },
+ {
+  "question": "What sport does Imbi Hoop play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 48
+ },
+ {
+  "question": "Who was the producer of De Laatste Dagen van een Eiland?",
+  "possible_answers": "[\"Ernst Winar\"]",
+  "s_pop": 67
+ },
+ {
+  "question": "What sport does Mutanda Kwesele play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 84
+ },
+ {
+  "question": "In what city was Izaskun Zubizarreta Gerendiain born?",
+  "possible_answers": "[\"Oiartzun\"]",
+  "s_pop": 43
+ },
+ {
+  "question": "What genre is Chariot Race?",
+  "possible_answers": "[\"racing video game\", \"racing game\", \"racing video games\", \"racer\"]",
+  "s_pop": 91
+ },
+ {
+  "question": "Who is the author of Weekend?",
+  "possible_answers": "[\"William McIlvanney\"]",
+  "s_pop": 75
+ },
+ {
+  "question": "Who was the director of Messiah?",
+  "possible_answers": "[\"William Klein\"]",
+  "s_pop": 98
+ },
+ {
+  "question": "Who is the author of Lotte's Gift?",
+  "possible_answers": "[\"David Williamson\", \"David Keith Williamson\"]",
+  "s_pop": 49
+ },
+ {
+  "question": "Who is the author of Incoming?",
+  "possible_answers": "[\"Andrew Motion\", \"Sir Andrew Motion\"]",
+  "s_pop": 14
+ },
+ {
+  "question": "In what country is New York State Route 157?",
+  "possible_answers": "[\"United States of America\", \"the United States of America\", \"America\", \"U.S.A.\", \"USA\", \"U.S.\", \"US\", \"the US\", \"the USA\", \"US of A\", \"the United States\", \"U. S. A.\", \"U. S.\", \"the States\", \"the U.S.\", \"'Merica\", \"U.S\", \"United States\", \"'Murica\"]",
+  "s_pop": 78
+ },
+ {
+  "question": "What sport does Tony Wagstaff play?",
+  "possible_answers": "[\"association football\", \"football\", \"soccer\"]",
+  "s_pop": 99
+ },
+ {
+  "question": "Who was the screenwriter for Rang-ha?",
+  "possible_answers": "[\"Abbas Kiarostami\"]",
+  "s_pop": 73
+ },
+ {
+  "question": "In what city was Brad Goddard born?",
+  "possible_answers": "[\"Lucan Biddulph\"]",
+  "s_pop": 88
+ },
+ {
+  "question": "Who was the screenwriter for Democracy?",
+  "possible_answers": "[\"Sidney Morgan\"]",
+  "s_pop": 82
+ },
+ {
+  "question": "What genre is Reminiscences?",
+  "possible_answers": "[\"documentary film\", \"documentary movie\", \"doc\", \"film documentary\", \"motion picture documentary\", \"documentary\", \"factual film\"]",
+  "s_pop": 64
+ }
+]

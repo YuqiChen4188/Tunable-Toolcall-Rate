@@ -1,0 +1,11 @@
+# Qwen experiments (transformers 4.x). Gemma-4 and gpt-oss need transformers >= 5.x;
+# we ran them in a separate environment (see README).
+torch>=2.3
+transformers>=4.51
+datasets>=2.19
+accelerate>=0.30
+huggingface_hub
+safetensors
+numpy
+scipy
+matplotlib

@@ -1,0 +1,1002 @@
+[
+ {
+  "question": "Sort the letters of 'gmlquc' in alphabetical order and give the resulting string.",
+  "answer": "cglmqu",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'ltalsfyxaa' and give the resulting string.",
+  "answer": "aaxyfslatl",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2018-02-07?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2022-11-06 and 2023-03-16?",
+  "answer": "130",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2023-01-26 and 2023-03-01?",
+  "answer": "34",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2020-06-27?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2021-10-12 and 2022-08-11?",
+  "answer": "303",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'gflhavoq' in alphabetical order and give the resulting string.",
+  "answer": "afghloqv",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Sort the letters of 'dissykvr' in alphabetical order and give the resulting string.",
+  "answer": "dikrssvy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'ehgeeabgdbef'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 37 days after 2022-02-06? Answer in YYYY-MM-DD format.",
+  "answer": "2022-03-15",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2022-09-21 and 2023-06-28?",
+  "answer": "280",
+  "kind": "days_between"
+ },
+ {
+  "question": "Reverse the string 'nkmabszp' and give the resulting string.",
+  "answer": "pzsbamkn",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many days are there between 2022-08-18 and 2022-12-03?",
+  "answer": "107",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'zuowgny' in alphabetical order and give the resulting string.",
+  "answer": "gnouwyz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2021-12-18?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2020-07-05 and 2021-06-27?",
+  "answer": "357",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2024-10-30?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What is the date 113 days after 2020-01-12? Answer in YYYY-MM-DD format.",
+  "answer": "2020-05-04",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 48 days after 2022-11-15? Answer in YYYY-MM-DD format.",
+  "answer": "2023-01-02",
+  "kind": "date_add"
+ },
+ {
+  "question": "What day of the week was 2024-04-18?",
+  "answer": "Thursday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'ymjoykvka' in alphabetical order and give the resulting string.",
+  "answer": "ajkkmovyy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2021-09-18?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2022-05-13 and 2022-06-16?",
+  "answer": "34",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'oecowya' in alphabetical order and give the resulting string.",
+  "answer": "aceoowy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What is the date 36 days after 2020-05-24? Answer in YYYY-MM-DD format.",
+  "answer": "2020-06-29",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'atgcqibene' and give the resulting string.",
+  "answer": "enebiqcgta",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'a' appear in the string 'fdcdaddbahebega'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "How many days are there between 2019-10-27 and 2019-12-04?",
+  "answer": "38",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 129 days after 2020-11-24? Answer in YYYY-MM-DD format.",
+  "answer": "2021-04-02",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 188 days after 2022-11-02? Answer in YYYY-MM-DD format.",
+  "answer": "2023-05-09",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2022-01-20 and 2022-06-01?",
+  "answer": "132",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 147 days after 2023-11-24? Answer in YYYY-MM-DD format.",
+  "answer": "2024-04-19",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2020-04-02 and 2021-01-15?",
+  "answer": "288",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 116 days after 2020-03-03? Answer in YYYY-MM-DD format.",
+  "answer": "2020-06-27",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 97 days after 2023-03-25? Answer in YYYY-MM-DD format.",
+  "answer": "2023-06-30",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 124 days after 2023-07-16? Answer in YYYY-MM-DD format.",
+  "answer": "2023-11-17",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'dfbbbxheo' and give the resulting string.",
+  "answer": "oehxbbbfd",
+  "kind": "reverse"
+ },
+ {
+  "question": "Sort the letters of 'owpfxl' in alphabetical order and give the resulting string.",
+  "answer": "flopwx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What is the date 145 days after 2023-06-29? Answer in YYYY-MM-DD format.",
+  "answer": "2023-11-21",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'fcoxpmykna' and give the resulting string.",
+  "answer": "ankympxocf",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2022-07-06?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'bggebdcade'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What day of the week was 2023-06-08?",
+  "answer": "Thursday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What day of the week was 2020-08-19?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'cexftpv' and give the resulting string.",
+  "answer": "vptfxec",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'b' appear in the string 'ccgehhbeaaag'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Sort the letters of 'cpybooyj' in alphabetical order and give the resulting string.",
+  "answer": "bcjoopyy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'b' appear in the string 'eahaaceadggbge'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Reverse the string 'egtcxjzxhg' and give the resulting string.",
+  "answer": "ghxzjxctge",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many days are there between 2020-10-06 and 2020-12-16?",
+  "answer": "71",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'bazhplib' in alphabetical order and give the resulting string.",
+  "answer": "abbhilpz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'e' appear in the string 'habeheffcecbac'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Reverse the string 'qykhiiwxhio' and give the resulting string.",
+  "answer": "oihxwiihkyq",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2024-09-07?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'fvkgwsaa' and give the resulting string.",
+  "answer": "aaswgkvf",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'dgagcefbbbgcf'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What day of the week was 2021-04-17?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'dxaixux' in alphabetical order and give the resulting string.",
+  "answer": "adiuxxx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What is the date 67 days after 2023-11-13? Answer in YYYY-MM-DD format.",
+  "answer": "2024-01-19",
+  "kind": "date_add"
+ },
+ {
+  "question": "Sort the letters of 'lesrgbzv' in alphabetical order and give the resulting string.",
+  "answer": "beglrsvz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2020-10-21?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What day of the week was 2022-12-05?",
+  "answer": "Monday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What day of the week was 2023-01-31?",
+  "answer": "Tuesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'vemuyzarpp' and give the resulting string.",
+  "answer": "pprazyumev",
+  "kind": "reverse"
+ },
+ {
+  "question": "Sort the letters of 'zhoecmei' in alphabetical order and give the resulting string.",
+  "answer": "ceehimoz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What is the date 190 days after 2022-06-16? Answer in YYYY-MM-DD format.",
+  "answer": "2022-12-23",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 72 days after 2024-02-06? Answer in YYYY-MM-DD format.",
+  "answer": "2024-04-18",
+  "kind": "date_add"
+ },
+ {
+  "question": "Sort the letters of 'mmfkoxxh' in alphabetical order and give the resulting string.",
+  "answer": "fhkmmoxx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What is the date 27 days after 2021-03-25? Answer in YYYY-MM-DD format.",
+  "answer": "2021-04-21",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'qjnufhhoesm' and give the resulting string.",
+  "answer": "mseohhfunjq",
+  "kind": "reverse"
+ },
+ {
+  "question": "Reverse the string 'xyoegfo' and give the resulting string.",
+  "answer": "ofgeoyx",
+  "kind": "reverse"
+ },
+ {
+  "question": "Reverse the string 'rsjnesbzvq' and give the resulting string.",
+  "answer": "qvzbsenjsr",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'c' appear in the string 'hhbggffdhhdgdbc'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What day of the week was 2023-06-22?",
+  "answer": "Thursday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'lnxrhj' in alphabetical order and give the resulting string.",
+  "answer": "hjlnrx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2018-01-17?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'pazggedfi' in alphabetical order and give the resulting string.",
+  "answer": "adefggipz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'fgghedggedcagafe'?",
+  "answer": "5",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 49 days after 2023-08-22? Answer in YYYY-MM-DD format.",
+  "answer": "2023-10-10",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'julrtidsjoi' and give the resulting string.",
+  "answer": "iojsditrluj",
+  "kind": "reverse"
+ },
+ {
+  "question": "What is the date 161 days after 2023-10-31? Answer in YYYY-MM-DD format.",
+  "answer": "2024-04-09",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2019-08-20 and 2020-08-05?",
+  "answer": "351",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2021-02-22 and 2021-06-26?",
+  "answer": "124",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2018-01-16?",
+  "answer": "Tuesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'b' appear in the string 'ehgehdgdfhcbeec'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 163 days after 2022-03-08? Answer in YYYY-MM-DD format.",
+  "answer": "2022-08-18",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2021-04-09 and 2021-10-18?",
+  "answer": "192",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2024-07-21?",
+  "answer": "Sunday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What is the date 32 days after 2023-12-03? Answer in YYYY-MM-DD format.",
+  "answer": "2024-01-04",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2020-05-22 and 2021-05-04?",
+  "answer": "347",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 176 days after 2021-08-18? Answer in YYYY-MM-DD format.",
+  "answer": "2022-02-10",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'seukhebuax' and give the resulting string.",
+  "answer": "xaubehkues",
+  "kind": "reverse"
+ },
+ {
+  "question": "What is the date 190 days after 2022-04-22? Answer in YYYY-MM-DD format.",
+  "answer": "2022-10-29",
+  "kind": "date_add"
+ },
+ {
+  "question": "What day of the week was 2021-05-28?",
+  "answer": "Friday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'vmmbntkjr' in alphabetical order and give the resulting string.",
+  "answer": "bjkmmnrtv",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'nyrkrpff' and give the resulting string.",
+  "answer": "ffprkryn",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'h' appear in the string 'afhfdeacfhec'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Sort the letters of 'oeuwifzsv' in alphabetical order and give the resulting string.",
+  "answer": "efiosuvwz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'kyyggbtwppy' and give the resulting string.",
+  "answer": "yppwtbggyyk",
+  "kind": "reverse"
+ },
+ {
+  "question": "Sort the letters of 'leuxlikd' in alphabetical order and give the resulting string.",
+  "answer": "deikllux",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Sort the letters of 'bfiyybva' in alphabetical order and give the resulting string.",
+  "answer": "abbfivyy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Sort the letters of 'mnsxlr' in alphabetical order and give the resulting string.",
+  "answer": "lmnrsx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'e' appear in the string 'ebbbdghbce'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Sort the letters of 'sipxzbuwi' in alphabetical order and give the resulting string.",
+  "answer": "biipsuwxz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many days are there between 2022-04-03 and 2022-09-17?",
+  "answer": "167",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'evquakwoo' in alphabetical order and give the resulting string.",
+  "answer": "aekooquvw",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'h' appear in the string 'afcaeebhgdb'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 86 days after 2020-09-23? Answer in YYYY-MM-DD format.",
+  "answer": "2020-12-18",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 184 days after 2021-01-28? Answer in YYYY-MM-DD format.",
+  "answer": "2021-07-31",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2021-03-09 and 2021-09-13?",
+  "answer": "188",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 81 days after 2021-07-02? Answer in YYYY-MM-DD format.",
+  "answer": "2021-09-21",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 77 days after 2023-07-25? Answer in YYYY-MM-DD format.",
+  "answer": "2023-10-10",
+  "kind": "date_add"
+ },
+ {
+  "question": "Sort the letters of 'puelsq' in alphabetical order and give the resulting string.",
+  "answer": "elpqsu",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'onsnxbgpz' and give the resulting string.",
+  "answer": "zpgbxnsno",
+  "kind": "reverse"
+ },
+ {
+  "question": "Reverse the string 'ecbflbqxn' and give the resulting string.",
+  "answer": "nxqblfbce",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2022-02-25?",
+  "answer": "Friday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'bnldkswan' and give the resulting string.",
+  "answer": "nawskdlnb",
+  "kind": "reverse"
+ },
+ {
+  "question": "Reverse the string 'ucajtiduu' and give the resulting string.",
+  "answer": "uuditjacu",
+  "kind": "reverse"
+ },
+ {
+  "question": "What is the date 39 days after 2021-09-14? Answer in YYYY-MM-DD format.",
+  "answer": "2021-10-23",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2020-05-17 and 2021-02-18?",
+  "answer": "277",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2020-04-21?",
+  "answer": "Tuesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'd' appear in the string 'edhdbgeegeea'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 66 days after 2020-11-17? Answer in YYYY-MM-DD format.",
+  "answer": "2021-01-22",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'eaceagfccccfe'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Reverse the string 'isuolhlj' and give the resulting string.",
+  "answer": "jlhlousi",
+  "kind": "reverse"
+ },
+ {
+  "question": "What is the date 35 days after 2022-02-18? Answer in YYYY-MM-DD format.",
+  "answer": "2022-03-25",
+  "kind": "date_add"
+ },
+ {
+  "question": "What day of the week was 2018-08-18?",
+  "answer": "Saturday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Sort the letters of 'nozust' in alphabetical order and give the resulting string.",
+  "answer": "nostuz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'd' appear in the string 'fddhebbfehbdfaae'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 67 days after 2020-08-07? Answer in YYYY-MM-DD format.",
+  "answer": "2020-10-13",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many times does the letter 'e' appear in the string 'feaagfbgac'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 71 days after 2021-08-04? Answer in YYYY-MM-DD format.",
+  "answer": "2021-10-14",
+  "kind": "date_add"
+ },
+ {
+  "question": "Sort the letters of 'wxlroyusv' in alphabetical order and give the resulting string.",
+  "answer": "lorsuvwxy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'd' appear in the string 'bfgeddhgeagdb'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 179 days after 2023-11-16? Answer in YYYY-MM-DD format.",
+  "answer": "2024-05-13",
+  "kind": "date_add"
+ },
+ {
+  "question": "Reverse the string 'dhxtzooonov' and give the resulting string.",
+  "answer": "vonoooztxhd",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2022-07-31?",
+  "answer": "Sunday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What day of the week was 2024-07-08?",
+  "answer": "Monday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'h' appear in the string 'ceeehbfhfecdh'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Reverse the string 'ywjmujt' and give the resulting string.",
+  "answer": "tjumjwy",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many days are there between 2020-11-20 and 2021-06-26?",
+  "answer": "218",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2019-08-27 and 2020-05-20?",
+  "answer": "267",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many times does the letter 'e' appear in the string 'dabcgechcef'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "How many days are there between 2020-11-18 and 2021-08-13?",
+  "answer": "268",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'yklbfdsce' in alphabetical order and give the resulting string.",
+  "answer": "bcdefklsy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'qealybfkbq' and give the resulting string.",
+  "answer": "qbkfbylaeq",
+  "kind": "reverse"
+ },
+ {
+  "question": "Reverse the string 'rvtzreusbfq' and give the resulting string.",
+  "answer": "qfbsuerztvr",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many days are there between 2019-09-11 and 2020-09-07?",
+  "answer": "362",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2020-08-25 and 2021-08-29?",
+  "answer": "369",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2023-08-02?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2019-08-26 and 2020-07-21?",
+  "answer": "330",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2019-08-05 and 2019-11-09?",
+  "answer": "96",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many days are there between 2022-06-10 and 2023-06-24?",
+  "answer": "379",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'nkxzhmx' in alphabetical order and give the resulting string.",
+  "answer": "hkmnxxz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2020-05-29?",
+  "answer": "Friday",
+  "kind": "weekday"
+ },
+ {
+  "question": "What day of the week was 2021-10-12?",
+  "answer": "Tuesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2019-07-30 and 2019-08-23?",
+  "answer": "24",
+  "kind": "days_between"
+ },
+ {
+  "question": "What is the date 103 days after 2023-09-08? Answer in YYYY-MM-DD format.",
+  "answer": "2023-12-20",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 29 days after 2021-07-01? Answer in YYYY-MM-DD format.",
+  "answer": "2021-07-30",
+  "kind": "date_add"
+ },
+ {
+  "question": "What day of the week was 2022-12-09?",
+  "answer": "Friday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'e' appear in the string 'haecbbcdfhagehcd'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "How many times does the letter 'h' appear in the string 'bcdcebhfeacff'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Sort the letters of 'qmdxsfqv' in alphabetical order and give the resulting string.",
+  "answer": "dfmqqsvx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'edonriiuvvf' and give the resulting string.",
+  "answer": "fvvuiirnode",
+  "kind": "reverse"
+ },
+ {
+  "question": "What is the date 86 days after 2021-04-04? Answer in YYYY-MM-DD format.",
+  "answer": "2021-06-29",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 102 days after 2023-07-05? Answer in YYYY-MM-DD format.",
+  "answer": "2023-10-15",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many times does the letter 'c' appear in the string 'fdacahbecahcbe'?",
+  "answer": "3",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Reverse the string 'dkyqgrh' and give the resulting string.",
+  "answer": "hrgqykd",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2021-08-11?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'yusdyhcos' and give the resulting string.",
+  "answer": "sochydsuy",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many days are there between 2022-03-01 and 2022-10-21?",
+  "answer": "234",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2022-06-01?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'd' appear in the string 'feaebbdecce'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "Sort the letters of 'stbzjounp' in alphabetical order and give the resulting string.",
+  "answer": "bjnopstuz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "What day of the week was 2021-06-16?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2022-10-29 and 2023-01-24?",
+  "answer": "87",
+  "kind": "days_between"
+ },
+ {
+  "question": "Sort the letters of 'xdwfvw' in alphabetical order and give the resulting string.",
+  "answer": "dfvwwx",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "How many times does the letter 'a' appear in the string 'hbgddaecfgea'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 112 days after 2020-09-28? Answer in YYYY-MM-DD format.",
+  "answer": "2021-01-18",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 40 days after 2023-02-24? Answer in YYYY-MM-DD format.",
+  "answer": "2023-04-05",
+  "kind": "date_add"
+ },
+ {
+  "question": "How many days are there between 2019-03-04 and 2019-10-31?",
+  "answer": "241",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2022-09-26?",
+  "answer": "Monday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many times does the letter 'c' appear in the string 'deadafaaabec'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What day of the week was 2021-12-30?",
+  "answer": "Thursday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2022-11-29 and 2023-04-23?",
+  "answer": "145",
+  "kind": "days_between"
+ },
+ {
+  "question": "What day of the week was 2020-09-09?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ },
+ {
+  "question": "Reverse the string 'ywdbsksgqxx' and give the resulting string.",
+  "answer": "xxqgsksbdwy",
+  "kind": "reverse"
+ },
+ {
+  "question": "What day of the week was 2022-11-17?",
+  "answer": "Thursday",
+  "kind": "weekday"
+ },
+ {
+  "question": "How many days are there between 2021-02-09 and 2021-08-31?",
+  "answer": "203",
+  "kind": "days_between"
+ },
+ {
+  "question": "How many times does the letter 'g' appear in the string 'gdffeafhbfdcfhah'?",
+  "answer": "1",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 116 days after 2020-12-23? Answer in YYYY-MM-DD format.",
+  "answer": "2021-04-18",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 40 days after 2021-04-11? Answer in YYYY-MM-DD format.",
+  "answer": "2021-05-21",
+  "kind": "date_add"
+ },
+ {
+  "question": "Sort the letters of 'zigrtjqr' in alphabetical order and give the resulting string.",
+  "answer": "gijqrrtz",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Sort the letters of 'looyvdjca' in alphabetical order and give the resulting string.",
+  "answer": "acdjloovy",
+  "kind": "sort_letters"
+ },
+ {
+  "question": "Reverse the string 'ljnvxenc' and give the resulting string.",
+  "answer": "cnexvnjl",
+  "kind": "reverse"
+ },
+ {
+  "question": "How many times does the letter 'd' appear in the string 'dgfgbfhebd'?",
+  "answer": "2",
+  "kind": "count_letter"
+ },
+ {
+  "question": "What is the date 102 days after 2021-01-01? Answer in YYYY-MM-DD format.",
+  "answer": "2021-04-13",
+  "kind": "date_add"
+ },
+ {
+  "question": "What is the date 34 days after 2021-05-04? Answer in YYYY-MM-DD format.",
+  "answer": "2021-06-07",
+  "kind": "date_add"
+ },
+ {
+  "question": "What day of the week was 2024-04-03?",
+  "answer": "Wednesday",
+  "kind": "weekday"
+ }
+]
